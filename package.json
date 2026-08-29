@@ -1,5 +1,6 @@
 {
   "name": "risefit",
+  "homepage": "https://saranraj310807.github.io/Risefit/",
   "version": "1.0.0",
   "main": "index.ts",
   "dependencies": {
